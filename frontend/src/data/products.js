@@ -23,8 +23,8 @@ export const products = [
     price: 27.98,
     category: "Organizadores",
     color: "Única",
-    image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500",
-    description: "Espelho de camarim portátil com LED para maquiagem profissional."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xhgf2p72_ESPELHO%20CAMARIM%209.jpg",
+    description: "Espelho de camarim portátil com LED para maquiagem profissional. Ampliação 10x e dobrável."
   },
   {
     id: 4,
@@ -32,8 +32,8 @@ export const products = [
     price: 29.99,
     category: "Cozinha",
     color: "Inox",
-    image: "https://images.unsplash.com/photo-1584668735613-c1eb49fca633?w=500",
-    description: "Conjunto com 3 potes redondos em inox com tampa plástica para armazenamento."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/gwett1tx_CUBA%20INOX%203.jpg",
+    description: "Conjunto com 3 potes redondos em inox com tampa plástica para armazenamento. Marca Wincy."
   },
   {
     id: 5,
@@ -41,17 +41,17 @@ export const products = [
     price: 7.59,
     category: "Cozinha",
     color: "Preto",
-    image: "https://images.unsplash.com/photo-1556910585-e448a609b97c?w=500",
-    description: "Amassador de alho prático e resistente para sua cozinha."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/vbwfadk2_IMG_20260214_130101.jpg",
+    description: "Amassador de alho prático e resistente para sua cozinha. Design ergonômico."
   },
   {
     id: 6,
     name: "Afiador de Facas",
     price: 26.58,
     category: "Cozinha",
-    color: "Preto",
-    image: "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=500",
-    description: "Afiador de facas profissional para manter suas lâminas sempre afiadas."
+    color: "Preto e Vermelho",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/e2ojsdil_IMG_20260420_211042.png",
+    description: "Afiador de facas profissional com 3 níveis de afiação. Afie em segundos com segurança."
   },
   {
     id: 7,
@@ -67,9 +67,9 @@ export const products = [
     name: "Carregador Turbo Cabo Tipo C 1 Metro 4.8A Com 2 Entradas USB",
     price: 41.98,
     category: "Tecnologia",
-    color: "Único",
-    image: "https://images.unsplash.com/photo-1591290619762-c588f5288b0f?w=500",
-    description: "Carregador turbo com cabo tipo C de 1 metro, 4.8A e 2 entradas USB."
+    color: "Branco",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/ez7esus0_CARREGADOR%203.jpg",
+    description: "Carregador turbo marca H'maston com 4.8A e 2 entradas USB. Certificado Anatel."
   },
   {
     id: 9,
