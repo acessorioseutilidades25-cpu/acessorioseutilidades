@@ -14,27 +14,38 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import LGPD from "./pages/LGPD";
+import NavbarTest from "./pages/NavbarTest";
 
 function App() {
   return (
     <CartProvider>
       <BrowserRouter>
         <div className="App flex flex-col min-h-screen">
-          <Navbar />
-          <Cart />
-          <main className="flex-grow">
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/produtos" element={<Products />} />
-              <Route path="/produto/:id" element={<ProductDetail />} />
-              <Route path="/checkout" element={<Checkout />} />
-              <Route path="/sobre" element={<About />} />
-              <Route path="/contato" element={<Contact />} />
-              <Route path="/privacidade" element={<Privacy />} />
-              <Route path="/lgpd" element={<LGPD />} />
-            </Routes>
-          </main>
-          <Footer />
+          <Routes>
+            {/* Página de teste do navbar - sem navbar padrão */}
+            <Route path="/teste-navbar" element={<NavbarTest />} />
+            
+            {/* Rotas normais com navbar */}
+            <Route path="/*" element={
+              <>
+                <Navbar />
+                <Cart />
+                <main className="flex-grow">
+                  <Routes>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/produtos" element={<Products />} />
+                    <Route path="/produto/:id" element={<ProductDetail />} />
+                    <Route path="/checkout" element={<Checkout />} />
+                    <Route path="/sobre" element={<About />} />
+                    <Route path="/contato" element={<Contact />} />
+                    <Route path="/privacidade" element={<Privacy />} />
+                    <Route path="/lgpd" element={<LGPD />} />
+                  </Routes>
+                </main>
+                <Footer />
+              </>
+            } />
+          </Routes>
           <Toaster position="top-right" />
         </div>
       </BrowserRouter>
