@@ -23,11 +23,11 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3">
+          <Link to="/" className="flex items-center space-x-3 group">
             <img 
               src="https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/r23zygfn_Sem%20t%C3%ADtulo.png" 
               alt="Acessórios & Utilidades" 
-              className="h-14 w-auto"
+              className="h-20 w-auto transition-transform duration-300 group-hover:scale-105 drop-shadow-md"
             />
           </Link>
 

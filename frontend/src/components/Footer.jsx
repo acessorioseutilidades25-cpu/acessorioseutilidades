@@ -9,11 +9,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo e Descrição */}
           <div className="col-span-1 md:col-span-2">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/r23zygfn_Sem%20t%C3%ADtulo.png" 
-              alt="Acessórios & Utilidades" 
-              className="h-16 w-auto mb-4 brightness-0 invert"
-            />
+            <div className="bg-white p-3 rounded-lg inline-block mb-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/r23zygfn_Sem%20t%C3%ADtulo.png" 
+                alt="Acessórios & Utilidades" 
+                className="h-16 w-auto"
+              />
+            </div>
             <p className="text-gray-300 text-sm leading-relaxed">
               Sua loja completa de utilidades domésticas, organização e acessórios. 
               Produtos de qualidade para facilitar seu dia a dia.
