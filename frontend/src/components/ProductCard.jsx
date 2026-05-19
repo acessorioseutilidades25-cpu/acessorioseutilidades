@@ -18,13 +18,13 @@ const ProductCard = ({ product }) => {
   return (
     <Link to={`/produto/${product.id}`}>
       <Card className="h-full hover:shadow-xl transition-all duration-300 group cursor-pointer overflow-hidden">
-        <div className="relative overflow-hidden">
+        <div className="relative overflow-hidden bg-white">
           <img
             src={product.image}
             alt={product.name}
-            className="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500"
+            className="w-full h-56 object-contain p-4 group-hover:scale-105 transition-transform duration-500"
           />
-          <div className="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+          <div className="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-semibold shadow-lg">
             {product.category}
           </div>
         </div>

@@ -48,13 +48,13 @@ const ProductDetail = () => {
         <div className="bg-white rounded-2xl shadow-lg overflow-hidden mb-16">
           <div className="grid md:grid-cols-2 gap-8 p-8">
             {/* Image */}
-            <div className="relative">
+            <div className="relative bg-white rounded-xl p-6">
               <img
                 src={product.image}
                 alt={product.name}
-                className="w-full h-96 object-cover rounded-xl"
+                className="w-full h-96 object-contain"
               />
-              <div className="absolute top-4 left-4 bg-orange-500 text-white px-4 py-2 rounded-full font-semibold">
+              <div className="absolute top-4 left-4 bg-orange-500 text-white px-4 py-2 rounded-full font-semibold shadow-lg">
                 {product.category}
               </div>
             </div>
