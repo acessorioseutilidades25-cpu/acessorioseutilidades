@@ -27,6 +27,12 @@ const ProductCard = ({ product }) => {
           <div className="absolute top-3 right-3 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-semibold shadow-lg">
             {product.category}
           </div>
+          {product.variants && product.variants.length > 0 && (
+            <div className="absolute bottom-3 left-3 bg-blue-900 text-white px-3 py-1 rounded-full text-xs font-semibold shadow-lg flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-orange-400" />
+              {product.variants.length} opções
+            </div>
+          )}
         </div>
         
         <CardContent className="p-4">

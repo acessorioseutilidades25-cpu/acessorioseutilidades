@@ -4,18 +4,9 @@ export const products = [
     name: "Estojo Necessaire Organizadora Multiuso Com Alça De Mão",
     price: 19.99,
     category: "Organizadores",
-    color: "Variada",
-    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500",
-    description: "Necessaire organizadora multiuso com alça de mão, perfeita para viagens e uso diário."
-  },
-  {
-    id: 2,
-    name: "Estojo Grande Escolar Com Alça 4 Compartimentos Divisões",
-    price: 7.99,
-    category: "Organizadores",
-    color: "Menina",
-    image: "https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?w=500",
-    description: "Estojo escolar grande com 4 compartimentos, ideal para organização escolar."
+    color: "Cinza",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/9ls4pmld_NECESSAIRE%203.jpg",
+    description: "Necessaire organizadora multiuso com alça de mão e múltiplos compartimentos. Perfeita para viagens, organização de cosméticos e itens pessoais."
   },
   {
     id: 3,
@@ -58,9 +49,9 @@ export const products = [
     name: "Mouse Wireless Recarregável Led Rgb 2.4 Ghz Sem Fio",
     price: 11.99,
     category: "Tecnologia",
-    color: "RGB",
-    image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500",
-    description: "Mouse sem fio recarregável com iluminação LED RGB e conexão 2.4GHz."
+    color: "Preto RGB",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/yaht0mqg_IMG_20251224_205641.jpg",
+    description: "Mouse sem fio recarregável com iluminação LED RGB, Bluetooth 5.0 e conexão 2.4GHz. Slim e ergonômico."
   },
   {
     id: 8,
@@ -77,8 +68,8 @@ export const products = [
     price: 14.99,
     category: "Mochilas",
     color: "Preto",
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
-    description: "Mochila reforçada grande com entradas para USB e fone, ideal para faculdade."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/hnks8yv5_MOCHILA%208%20UNIV.jpg",
+    description: "Mochila reforçada grande com entradas para USB e fone P2. Ideal para faculdade e trabalho. Múltiplos compartimentos."
   },
   {
     id: 10,
@@ -86,116 +77,97 @@ export const products = [
     price: 5.99,
     category: "Mochilas",
     color: "Preto",
-    image: "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=500",
-    description: "Mochila executiva espaçosa com compartimento para notebook e entrada USB."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/3fu5oyti_MOCHILA%201%20ESCO.jpg",
+    description: "Mochila executiva espaçosa com compartimento para notebook e entrada USB. Disponível em 4 cores.",
+    variants: [
+      { color: "Preto", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/3fu5oyti_MOCHILA%201%20ESCO.jpg", colorCode: "#000000" },
+      { color: "Azul", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/3fu5oyti_MOCHILA%201%20ESCO.jpg", colorCode: "#1e3a8a" },
+      { color: "Vermelho", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/3fu5oyti_MOCHILA%201%20ESCO.jpg", colorCode: "#dc2626" },
+      { color: "Cinza", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/3fu5oyti_MOCHILA%201%20ESCO.jpg", colorCode: "#6b7280" }
+    ]
   },
   {
     id: 11,
-    name: "Saco De Armazenamento Gancho Redondo",
-    price: 20.98,
+    name: "Gancho Porta Bolsa Dourado com Pedra",
+    price: 13.49,
     category: "Ganchos",
-    color: "Roxo Brilhante",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Saco de armazenamento com gancho redondo, cor roxo brilhante."
+    color: "Dourado com Pedra",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg",
+    description: "Gancho porta bolsa elegante dourado com pedra decorativa. Dobrável e compacto. Disponível em 3 cores.",
+    variants: [
+      { color: "Preto", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg", colorCode: "#000000" },
+      { color: "Branco", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg", colorCode: "#ffffff" },
+      { color: "Roxo", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg", colorCode: "#9333ea" }
+    ]
   },
   {
     id: 12,
-    name: "Gancho Redondo Brilhante",
-    price: 30.79,
-    category: "Ganchos",
-    color: "Branco Brilhante",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho redondo brilhante na cor branca, resistente e decorativo."
-  },
-  {
-    id: 13,
-    name: "Gancho Redondo Brilhante",
-    price: 12.31,
-    category: "Ganchos",
-    color: "Preto Brilhante",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho redondo brilhante na cor preta, perfeito para decoração."
-  },
-  {
-    id: 14,
-    name: "Gancho Redondo Mesclado",
-    price: 43.10,
-    category: "Ganchos",
-    color: "Amarelo Mesclado",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho redondo com acabamento amarelo mesclado."
-  },
-  {
-    id: 15,
-    name: "Gancho Brilhante",
+    name: "Gancho Porta Bolsa Prateado com Pedra",
     price: 18.99,
     category: "Ganchos",
-    color: "Vermelho Brilhante",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho com acabamento vermelho brilhante, resistente."
-  },
-  {
-    id: 16,
-    name: "Gancho Dourado",
-    price: 7.59,
-    category: "Ganchos",
-    color: "Preto",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho com detalhes dourados e base preta."
-  },
-  {
-    id: 17,
-    name: "Gancho Dourado",
-    price: 26.58,
-    category: "Ganchos",
-    color: "Branco",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho com detalhes dourados e base branca."
-  },
-  {
-    id: 18,
-    name: "Gancho Dourado",
-    price: 13.49,
-    category: "Ganchos",
-    color: "Roxo",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Gancho com detalhes dourados e base roxa."
+    color: "Prateado",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/d8iyouox_foto%20mkt%20tiktok.jpg",
+    description: "Gancho porta bolsa prático, elegante e resistente. Leve sua bolsa para qualquer lugar com segurança e estilo! Disponível em 4 cores.",
+    variants: [
+      { color: "Preto", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/d8iyouox_foto%20mkt%20tiktok.jpg", colorCode: "#000000" },
+      { color: "Branco", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/d8iyouox_foto%20mkt%20tiktok.jpg", colorCode: "#ffffff" },
+      { color: "Roxo", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/d8iyouox_foto%20mkt%20tiktok.jpg", colorCode: "#9333ea" },
+      { color: "Vermelho", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/d8iyouox_foto%20mkt%20tiktok.jpg", colorCode: "#dc2626" }
+    ]
   },
   {
     id: 19,
-    name: "Enrolador de Fio",
+    name: "Enrolador Organizador de Fios e Cabos",
     price: 5.39,
-    category: "Ganchos",
-    color: "Variado",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
-    description: "Enrolador de fio prático para organização de cabos."
-  },
-  {
-    id: 20,
-    name: "Suporte de Celular Com Dedos",
-    price: 18.88,
-    category: "Ganchos",
-    color: "Variado",
-    image: "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=500",
-    description: "Suporte de celular com formato de dedos para melhor pegada."
+    category: "Organizadores",
+    color: "Preto",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/b5j639sz_org_jpg.jpg",
+    description: "Acabe com a bagunça de fios e cabos! Instalação fácil com adesivo forte. Design discreto e moderno. Protege seus cabos e evita danos."
   },
   {
     id: 21,
     name: "Suporte de Celular Transparente",
     price: 79.99,
-    category: "Ganchos",
+    category: "Tecnologia",
     color: "Transparente",
-    image: "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=500",
-    description: "Suporte de celular em acrílico transparente, moderno e funcional."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/vxbvlfuh_IMG_20260215_092156.jpg",
+    description: "Suporte de celular em acrílico transparente, moderno e funcional. Ideal para mesa de trabalho."
+  },
+  {
+    id: 24,
+    name: "Suporte de Celular com Dedos - Ergonômico",
+    price: 18.88,
+    category: "Tecnologia",
+    color: "Variado",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg",
+    description: "Suporte de celular com encaixe para dedos. Ergonômico, evita dores na mão e funciona também como suporte de mesa. Disponível em 3 cores.",
+    variants: [
+      { color: "Verde", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg", colorCode: "#86efac" },
+      { color: "Rosa", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg", colorCode: "#fda4af" },
+      { color: "Azul", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/j5674kmc_original_fed61a10-ca23-4a97-a670-591c9f88d298_Screenshot_2026-02-15-08-22-08-580_com.einnovation.temu.jpg", colorCode: "#93c5fd" }
+    ]
   },
   {
     id: 22,
-    name: "Papel Filtro Brigitta",
+    name: "Papel Filtro Brigitta 102 - Kit com 3 Caixas",
     price: 31.99,
-    category: "Outros",
+    category: "Cozinha",
     color: "Natural",
-    image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500",
-    description: "Papel filtro de alta qualidade para café."
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/78gqg7mt_brigitta%203.png",
+    description: "Papel filtro Brigitta 102 - Kit com 3 caixas de 30 unidades cada. Praticidade e higiene no dia a dia para seu café."
+  },
+  {
+    id: 23,
+    name: "Organizador de Roupas e Pertences - Kit com 2",
+    price: 49.99,
+    category: "Organizadores",
+    color: "Azul Nuvem",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/toh348n3_Organizadores%20pr%C3%A1ticos%20para%20seu%20espa%C3%A7o.png",
+    description: "Organize com praticidade! Armazene suas roupas, edredons e pertences. Kit com 2 organizadores em tamanhos diferentes com visor transparente e alças resistentes.",
+    variants: [
+      { color: "Pequeno", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/toh348n3_Organizadores%20pr%C3%A1ticos%20para%20seu%20espa%C3%A7o.png", colorCode: "#94a3b8" },
+      { color: "Grande", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/toh348n3_Organizadores%20pr%C3%A1ticos%20para%20seu%20espa%C3%A7o.png", colorCode: "#475569" }
+    ]
   }
 ];
 
@@ -204,6 +176,5 @@ export const categories = [
   { id: 2, name: "Cozinha", icon: "ChefHat" },
   { id: 3, name: "Tecnologia", icon: "Laptop" },
   { id: 4, name: "Mochilas", icon: "Backpack" },
-  { id: 5, name: "Ganchos", icon: "Anchor" },
-  { id: 6, name: "Outros", icon: "MoreHorizontal" }
+  { id: 5, name: "Ganchos", icon: "Anchor" }
 ];
