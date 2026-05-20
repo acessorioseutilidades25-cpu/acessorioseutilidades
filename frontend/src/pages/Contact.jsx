@@ -52,8 +52,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-2">Email</h3>
-                    <a href="mailto:contato@acessoriosutilidades.com.br" className="text-gray-600 hover:text-orange-500 transition-colors">
-                      contato@acessoriosutilidades.com.br
+                    <a href="mailto:contato@acessorioseutilidades25.com.br" className="text-gray-600 hover:text-orange-500 transition-colors text-sm">
+                      contato@acessorioseutilidades25.com.br
                     </a>
                   </div>
                 </div>
@@ -67,9 +67,9 @@ const Contact = () => {
                     <Phone className="h-6 w-6 text-blue-900" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-2">Telefone</h3>
-                    <a href="tel:+5511999999999" className="text-gray-600 hover:text-orange-500 transition-colors">
-                      (11) 99999-9999
+                    <h3 className="font-semibold text-gray-900 mb-2">WhatsApp</h3>
+                    <a href="https://wa.me/5521995647746" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-orange-500 transition-colors">
+                      (21) 99564-7746
                     </a>
                   </div>
                 </div>
@@ -83,9 +83,9 @@ const Contact = () => {
                     <MapPin className="h-6 w-6 text-orange-500" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-2">Endereço</h3>
+                    <h3 className="font-semibold text-gray-900 mb-2">Atendimento</h3>
                     <p className="text-gray-600">
-                      São Paulo, SP<br />
+                      Rio de Janeiro - RJ<br />
                       Brasil
                     </p>
                   </div>

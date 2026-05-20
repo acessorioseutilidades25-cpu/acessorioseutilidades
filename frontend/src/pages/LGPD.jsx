@@ -156,10 +156,10 @@ const LGPD = () => {
               <div className="mt-4 space-y-2">
                 <p className="font-medium text-gray-900">Para exercer seus direitos ou tirar dúvidas:</p>
                 <p className="text-gray-700">
-                  <span className="font-medium">Email:</span> <a href="mailto:lgpd@acessoriosutilidades.com.br" className="text-orange-500 hover:underline">lgpd@acessoriosutilidades.com.br</a>
+                  <span className="font-medium">Email:</span> <a href="mailto:lgpd@acessorioseutilidades25.com.br" className="text-orange-500 hover:underline">lgpd@acessorioseutilidades25.com.br</a>
                 </p>
                 <p className="text-gray-700">
-                  <span className="font-medium">Telefone:</span> (11) 99999-9999
+                  <span className="font-medium">WhatsApp:</span> <a href="https://wa.me/5521995647746" target="_blank" rel="noopener noreferrer" className="text-orange-500 hover:underline">(21) 99564-7746</a>
                 </p>
               </div>
             </div>

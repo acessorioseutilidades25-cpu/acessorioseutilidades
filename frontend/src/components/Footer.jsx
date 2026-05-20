@@ -75,7 +75,7 @@ const Footer = () => {
                 <a href="#" className="text-gray-300 hover:text-orange-400 transition-colors">
                   <Instagram className="h-5 w-5" />
                 </a>
-                <a href="mailto:contato@acessoriostilidades.com.br" className="text-gray-300 hover:text-orange-400 transition-colors">
+                <a href="mailto:contato@acessorioseutilidades25.com.br" className="text-gray-300 hover:text-orange-400 transition-colors">
                   <Mail className="h-5 w-5" />
                 </a>
               </div>

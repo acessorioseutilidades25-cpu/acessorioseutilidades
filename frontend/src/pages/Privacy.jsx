@@ -138,7 +138,7 @@ const Privacy = () => {
               Para questões sobre esta Política de Privacidade, entre em contato conosco:
             </p>
             <p className="mt-4 text-gray-700">
-              <span className="font-medium">Email:</span> <a href="mailto:privacidade@acessoriosutilidades.com.br" className="text-orange-500 hover:underline">privacidade@acessoriosutilidades.com.br</a>
+              <span className="font-medium">Email:</span> <a href="mailto:privacidade@acessorioseutilidades25.com.br" className="text-orange-500 hover:underline">privacidade@acessorioseutilidades25.com.br</a>
             </p>
           </section>
         </div>
