@@ -8,8 +8,8 @@ import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card'
 import { toast } from 'sonner';
 import { CreditCard, Truck, CheckCircle, MessageCircle, Copy, QrCode } from 'lucide-react';
 
-const WHATSAPP_NUMBER = "5511999999999"; // Substituir pelo número real
-const PIX_KEY = "contato@acessoriosutilidades.com.br"; // Substituir pela chave PIX real
+const WHATSAPP_NUMBER = "5521995647746"; // Número da loja
+const PIX_KEY = "47.259.918/0001-13"; // CNPJ - Chave PIX
 
 const Checkout = () => {
   const { cart, getCartTotal, clearCart, getCartItemKey } = useCart();
