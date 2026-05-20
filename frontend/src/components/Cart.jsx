@@ -5,7 +5,7 @@ import { Button } from './ui/button';
 import { Link } from 'react-router-dom';
 
 const Cart = () => {
-  const { cart, removeFromCart, updateQuantity, getCartTotal, isCartOpen, setIsCartOpen } = useCart();
+  const { cart, removeFromCart, updateQuantity, getCartTotal, isCartOpen, setIsCartOpen, getCartItemKey } = useCart();
 
   if (!isCartOpen) return null;
 
@@ -28,6 +28,7 @@ const Cart = () => {
           <button
             onClick={() => setIsCartOpen(false)}
             className="text-gray-400 hover:text-gray-600 transition-colors"
+            data-testid="close-cart"
           >
             <X className="h-6 w-6" />
           </button>
@@ -42,46 +43,61 @@ const Cart = () => {
             </div>
           ) : (
             <div className="space-y-4">
-              {cart.map((item) => (
-                <div key={item.id} className="flex gap-4 bg-gray-50 p-4 rounded-lg">
-                  <img
-                    src={item.image}
-                    alt={item.name}
-                    className="w-20 h-20 object-cover rounded-md"
-                  />
-                  <div className="flex-1">
-                    <h3 className="font-semibold text-sm text-gray-900 line-clamp-2">
-                      {item.name}
-                    </h3>
-                    <p className="text-orange-600 font-bold mt-1">
-                      R$ {item.price.toFixed(2)}
-                    </p>
-                    
-                    {/* Quantity Controls */}
-                    <div className="flex items-center mt-2 space-x-2">
-                      <button
-                        onClick={() => updateQuantity(item.id, item.quantity - 1)}
-                        className="bg-white border border-gray-300 rounded-md p-1 hover:bg-gray-100 transition-colors"
-                      >
-                        <Minus className="h-4 w-4" />
-                      </button>
-                      <span className="w-8 text-center font-semibold">{item.quantity}</span>
-                      <button
-                        onClick={() => updateQuantity(item.id, item.quantity + 1)}
-                        className="bg-white border border-gray-300 rounded-md p-1 hover:bg-gray-100 transition-colors"
-                      >
-                        <Plus className="h-4 w-4" />
-                      </button>
-                      <button
-                        onClick={() => removeFromCart(item.id)}
-                        className="ml-auto text-red-500 hover:text-red-700 text-sm font-medium transition-colors"
-                      >
-                        Remover
-                      </button>
+              {cart.map((item) => {
+                const itemKey = getCartItemKey(item);
+                return (
+                  <div key={itemKey} className="flex gap-4 bg-gray-50 p-4 rounded-lg" data-testid={`cart-item-${item.id}`}>
+                    <img
+                      src={item.image}
+                      alt={item.name}
+                      className="w-20 h-20 object-contain bg-white rounded-md p-1"
+                    />
+                    <div className="flex-1">
+                      <h3 className="font-semibold text-sm text-gray-900 line-clamp-2">
+                        {item.name}
+                      </h3>
+                      {/* Display selected color/variant */}
+                      {item.color && item.color !== 'Única' && (
+                        <div className="flex items-center mt-1">
+                          <span className="text-xs text-gray-600 font-medium">Cor: </span>
+                          <span className="ml-1 text-xs font-semibold text-blue-900 bg-blue-50 px-2 py-0.5 rounded-full">
+                            {item.color}
+                          </span>
+                        </div>
+                      )}
+                      <p className="text-orange-600 font-bold mt-1">
+                        R$ {item.price.toFixed(2)}
+                      </p>
+                      
+                      {/* Quantity Controls */}
+                      <div className="flex items-center mt-2 space-x-2">
+                        <button
+                          onClick={() => updateQuantity(itemKey, item.quantity - 1)}
+                          className="bg-white border border-gray-300 rounded-md p-1 hover:bg-gray-100 transition-colors"
+                          data-testid="cart-decrease-quantity"
+                        >
+                          <Minus className="h-4 w-4" />
+                        </button>
+                        <span className="w-8 text-center font-semibold">{item.quantity}</span>
+                        <button
+                          onClick={() => updateQuantity(itemKey, item.quantity + 1)}
+                          className="bg-white border border-gray-300 rounded-md p-1 hover:bg-gray-100 transition-colors"
+                          data-testid="cart-increase-quantity"
+                        >
+                          <Plus className="h-4 w-4" />
+                        </button>
+                        <button
+                          onClick={() => removeFromCart(itemKey)}
+                          className="ml-auto text-red-500 hover:text-red-700 text-sm font-medium transition-colors"
+                          data-testid="cart-remove-item"
+                        >
+                          Remover
+                        </button>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>
@@ -96,7 +112,7 @@ const Cart = () => {
               </span>
             </div>
             <Link to="/checkout" onClick={() => setIsCartOpen(false)}>
-              <Button className="w-full bg-orange-500 hover:bg-orange-600 text-white font-semibold py-6 text-lg">
+              <Button className="w-full bg-orange-500 hover:bg-orange-600 text-white font-semibold py-6 text-lg" data-testid="finalize-purchase">
                 Finalizar Compra
               </Button>
             </Link>

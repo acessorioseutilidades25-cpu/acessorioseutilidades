@@ -138,14 +138,26 @@ export const products = [
     name: "Suporte de Celular com Dedos - Ergonômico",
     price: 18.88,
     category: "Tecnologia",
-    color: "Variado",
-    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg",
-    description: "Suporte de celular com encaixe para dedos. Ergonômico, evita dores na mão e funciona também como suporte de mesa. Disponível em 3 cores.",
+    color: "Azul Pastel",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg",
+    description: "Suporte de celular com encaixe para dedos. Ergonômico, evita dores na mão e funciona também como suporte de mesa. Disponível em 6 cores pastel.",
     variants: [
-      { color: "Verde", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg", colorCode: "#86efac" },
-      { color: "Rosa", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xru1rhpt_original_fe79585a-dc93-41b2-82c6-5630ecdeb5f4_Screenshot_2026-02-14-17-29-32-772_com.alibaba.aliexpresshd.jpg", colorCode: "#fda4af" },
-      { color: "Azul", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/j5674kmc_original_fed61a10-ca23-4a97-a670-591c9f88d298_Screenshot_2026-02-15-08-22-08-580_com.einnovation.temu.jpg", colorCode: "#93c5fd" }
+      { color: "Azul Pastel", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#a7d8e8" },
+      { color: "Rosa Pastel", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#f8c8d8" },
+      { color: "Verde Menta", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#b8e0d2" },
+      { color: "Branco", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#ffffff" },
+      { color: "Amarelo", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#fff3a0" },
+      { color: "Coral", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/sy8xbo5k_IMG_20260216_131458.jpg", colorCode: "#ff8a7a" }
     ]
+  },
+  {
+    id: 25,
+    name: "Gancho Porta Bolsa Puzzle Autismo",
+    price: 22.99,
+    category: "Ganchos",
+    color: "Multicolorido",
+    image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/xdbzga16_IMG_20260129_123030.jpg",
+    description: "Gancho porta bolsa com tema do autismo - símbolo do quebra-cabeças colorido. Apoie a causa enquanto organiza sua bolsa com estilo. Dobrável e resistente."
   },
   {
     id: 22,

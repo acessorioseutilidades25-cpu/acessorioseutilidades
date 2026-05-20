@@ -9,11 +9,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo e Descrição */}
           <div className="col-span-1 md:col-span-2">
-            <div className="mb-6 inline-block bg-white rounded-2xl p-5 shadow-2xl">
+            <div className="mb-6 inline-block bg-white rounded-2xl p-6 shadow-2xl">
               <img 
-                src="https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/r23zygfn_Sem%20t%C3%ADtulo.png" 
+                src="https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/bnosrt4g_Copilot_20260517_113056.png.crdownload" 
                 alt="Acessórios & Utilidades" 
-                className="h-24 md:h-28 w-auto"
+                className="h-32 md:h-36 w-auto"
               />
             </div>
             <p className="text-gray-300 text-sm leading-relaxed max-w-md">

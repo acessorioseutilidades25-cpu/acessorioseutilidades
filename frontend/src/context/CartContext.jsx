@@ -10,6 +10,11 @@ export const useCart = () => {
   return context;
 };
 
+// Helper para gerar chave única considerando a variação de cor
+const getCartItemKey = (product) => {
+  return `${product.id}-${product.color || 'default'}`;
+};
+
 export const CartProvider = ({ children }) => {
   const [cart, setCart] = useState(() => {
     const savedCart = localStorage.getItem('cart');
@@ -23,34 +28,36 @@ export const CartProvider = ({ children }) => {
   }, [cart]);
 
   const addToCart = (product, quantity = 1) => {
+    const itemKey = getCartItemKey(product);
+    
     setCart(prevCart => {
-      const existingItem = prevCart.find(item => item.id === product.id);
+      const existingItem = prevCart.find(item => getCartItemKey(item) === itemKey);
       
       if (existingItem) {
         return prevCart.map(item =>
-          item.id === product.id
+          getCartItemKey(item) === itemKey
             ? { ...item, quantity: item.quantity + quantity }
             : item
         );
       }
       
-      return [...prevCart, { ...product, quantity }];
+      return [...prevCart, { ...product, quantity, cartItemKey: itemKey }];
     });
   };
 
-  const removeFromCart = (productId) => {
-    setCart(prevCart => prevCart.filter(item => item.id !== productId));
+  const removeFromCart = (itemKey) => {
+    setCart(prevCart => prevCart.filter(item => getCartItemKey(item) !== itemKey));
   };
 
-  const updateQuantity = (productId, quantity) => {
+  const updateQuantity = (itemKey, quantity) => {
     if (quantity <= 0) {
-      removeFromCart(productId);
+      removeFromCart(itemKey);
       return;
     }
     
     setCart(prevCart =>
       prevCart.map(item =>
-        item.id === productId ? { ...item, quantity } : item
+        getCartItemKey(item) === itemKey ? { ...item, quantity } : item
       )
     );
   };
@@ -78,7 +85,8 @@ export const CartProvider = ({ children }) => {
         getCartTotal,
         getCartCount,
         isCartOpen,
-        setIsCartOpen
+        setIsCartOpen,
+        getCartItemKey
       }}
     >
       {children}

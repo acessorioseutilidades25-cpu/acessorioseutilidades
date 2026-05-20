@@ -238,12 +238,25 @@ const Checkout = () => {
               <CardContent>
                 <div className="space-y-4">
                   {cart.map((item) => (
-                    <div key={item.id} className="flex justify-between items-start">
-                      <div className="flex-1">
+                    <div key={`${item.id}-${item.color}`} className="flex justify-between items-start gap-2 pb-3 border-b border-gray-100 last:border-0" data-testid={`checkout-item-${item.id}`}>
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        className="w-14 h-14 object-contain bg-gray-50 rounded-md p-1 flex-shrink-0"
+                      />
+                      <div className="flex-1 min-w-0">
                         <p className="font-medium text-sm line-clamp-2">{item.name}</p>
-                        <p className="text-sm text-gray-500">Qtd: {item.quantity}</p>
+                        {/* Display selected color/variant */}
+                        {item.color && item.color !== 'Única' && (
+                          <div className="mt-1">
+                            <span className="text-xs font-semibold text-blue-900 bg-blue-50 px-2 py-0.5 rounded-full inline-block">
+                              Cor: {item.color}
+                            </span>
+                          </div>
+                        )}
+                        <p className="text-sm text-gray-500 mt-1">Qtd: {item.quantity}</p>
                       </div>
-                      <p className="font-semibold text-blue-900">
+                      <p className="font-semibold text-blue-900 text-sm whitespace-nowrap">
                         R$ {(item.price * item.quantity).toFixed(2)}
                       </p>
                     </div>
