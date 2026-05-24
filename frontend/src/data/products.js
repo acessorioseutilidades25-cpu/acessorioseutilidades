@@ -118,12 +118,12 @@ export const products = [
   },
   {
     id: 13,
-    name: "Gancho Porta Bolsa Dourado Premium",
+    name: "Suporte Porta Bolsa Dourado Premium",
     price: 26.60,
     category: "Ganchos",
     color: "Dourado",
     image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg",
-    description: "Gancho porta bolsa dourado premium com acabamento elegante. Disponível em 3 cores.",
+    description: "Suporte porta bolsa dourado premium com acabamento elegante. Disponível em 3 cores.",
     variants: [
       { color: "Preto", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg", colorCode: "#000000" },
       { color: "Branco", image: "https://customer-assets.emergentagent.com/job_domestic-shop-6/artifacts/h1wqhees_IMG_20260306_213747.jpg", colorCode: "#ffffff" },
